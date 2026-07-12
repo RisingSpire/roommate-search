@@ -1,7 +1,16 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Login from './pages/Login'
+import ProfileSetup from './pages/ProfileSetup'
+import Dashboard from './pages/Dashboard'
+
 export default function App() {
   return (
-    <div className="bg-white min-h-screen flex items-center justify-center">
-      <h1 className="text-3xl font-bold text-blue-600">Tailwind is working</h1>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Login />} />
+        <Route path="/profile-setup" element={<ProfileSetup />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
